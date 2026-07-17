@@ -1,0 +1,11 @@
+resources:
+  jobs:
+    run_notebook:
+      name: run-notebook
+      queue:
+        enabled: true
+      tasks:
+        - task_key: helloworld_task
+          notebook_task:
+            notebook_path: ../helloworld.ipynb
+            
