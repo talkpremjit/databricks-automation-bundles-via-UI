@@ -1,0 +1,16 @@
+resources:
+  jobs:
+    job_2:
+      name: job 2
+      tasks:
+        - notebook_task:
+            notebook_path: ../src/job_2/helloworld.ipynb
+          task_key: job_2_and_notebook_run
+      email_notifications:
+        no_alert_for_skipped_runs: false
+      max_concurrent_runs: 1
+      performance_target: PERFORMANCE_OPTIMIZED
+      queue:
+        enabled: true
+      timeout_seconds: 0
+      webhook_notifications: {}
